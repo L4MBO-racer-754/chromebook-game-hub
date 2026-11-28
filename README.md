@@ -1,29 +1,21 @@
-# Simba UI — your personal desktop
+# Simba UI
 
-Simba UI is a playful browser-based desktop environment for local games and everyday tools. It combines a glassy desktop, rounded app icons, a glanceable lock screen, swipe-accessible quick settings, animated app windows, and a first-run welcome setup.
+A playful, browser-based desktop environment for local files and everyday tools.
 
 ## Run it
 
-Open `index.html` in a modern browser, or serve this folder from a local/static web server. No build step is required. Some browser APIs (notably battery and geolocation) may require a secure context such as HTTPS or localhost and are not available in every browser.
+Open `index.html` in a modern browser or serve this folder from a static web server. No build step is required.
 
-## Included
+## Features
 
-- Desktop, draggable app windows, animated open/close, dock, app library, compact mode, custom shortcuts
-- Swipe down from the top of the screen to open quick settings; swipe up to dismiss
-- First-run setup flow for welcome, display name, and starting wallpaper theme
-- Files app: import files or folders, drag and drop, download, preview images/audio/PDF/text/HTML, and unpack ZIP archives (JSZip is loaded on demand from a CDN)
-- Sandboxed previews for local HTML games and an address-bar browser
-- Notes saved in local storage, calculator, calendar, gallery, music player, game hub, clock/focus timer, weather location permission flow, and system monitor
-- Lock screen with live time/date and battery state where supported
-- Quick settings for simulated Wi-Fi/Bluetooth/airplane/focus toggles, brightness, and device readouts
-- Custom wallpaper picker
+- Animated first-run welcome flow and animated lock-screen unlock
+- Swipe down from the top edge of a touch screen to open quick settings; swipe up to dismiss
+- App windows with animated close, minimize, draggable title bars, near-fullscreen mode, and a browser fullscreen control
+- Browser app with an address bar, iframe preview, and an option to open a site in a new tab
+- Local file picker, notes, app library, and additional desktop app tiles
 
-## Privacy and browser limitations
+## Web and browser limitations
 
-Files selected or dropped into Simba UI are held in memory for the current page session; they are not uploaded. Notes and compact-mode preference are saved in browser local storage. Browser security does not permit a website to browse the device's entire filesystem or reliably report exact free disk space, battery, charging state, or network radio controls. These indicators use browser APIs only when available, and quick-setting switches are visual UI controls rather than changes to operating-system settings. HTML previews run in a sandboxed iframe and may not support features that require a full local server. ZIP extraction needs a network connection the first time to load JSZip.
+The in-app browser uses an iframe. Some websites intentionally block iframe embedding, require sign-in, or depend on browser features that are unavailable in an embedded frame. Use **Open in new tab** for sites that don't embed. Browser full-screen mode is subject to the browser's own permission and user-gesture rules.
 
-Simba UI is a website running inside your browser, not a replacement for or controller of your device's operating system.
-
-## License
-
-No license has been specified yet.
+Simba UI does not provide a proxy or bypass school, workplace, or network filters. Such controls are set by the network or device administrator; use permitted access or ask them to allow a site you need. A website also cannot provide unrestricted access to the device's filesystem or operating-system controls.
